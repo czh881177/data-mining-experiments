@@ -1,0 +1,14 @@
+
+===== 运行阶段 cls | 本机逻辑核数 32 | OMP=8 =====
+载入 169343x128, 用时 1.8s, 类别数 40
+抽样 50000: 训练 35000 / 测试 15000
+== STEP3 分类计时 ==
+RF-150树分类 n_jobs=1: 训练 54.2s | 推理 0.40s | accuracy_score=0.450
+RF-150树分类 n_jobs=2: 训练 27.8s | 推理 0.22s | accuracy_score=0.450
+RF-150树分类 n_jobs=4: 训练 15.0s | 推理 0.14s | accuracy_score=0.450
+分类树诊断: 平均节点数 6497, 平均深度 25.3
+LogReg-saga分类 n_jobs=1: 训练 61.4s | 推理 0.01s | accuracy_score=0.537
+LogReg-saga分类 n_jobs=2: 训练 61.7s | 推理 0.00s | accuracy_score=0.537
+LogReg-saga分类 n_jobs=4: 训练 61.8s | 推理 0.01s | accuracy_score=0.537
+MLP-128隐层分类 n_jobs=1: 训练 5.7s | 推理 0.01s | accuracy_score=0.547
+阶段 cls 完成
